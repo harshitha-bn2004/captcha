@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Modern Form with Captcha</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+<body>
+
+<div class="form-box">
+    <h2>Create Account</h2>
+
+    <div class="input-group">
+        <span class="material-symbols-outlined">person</span>
+        <input type="text" id="fname" placeholder="First Name">
+    </div>
+
+    <div class="input-group">
+        <span class="material-symbols-outlined">mail</span>
+        <input type="email" id="email" placeholder="Email Address">
+    </div>
+
+    <div class="captcha-box">
+        <span id="num1"></span> + <span id="num2"></span> = ?
+        <button id="refreshBtn" class="refresh">↻</button>
+    </div>
+
+    <input type="text" id="captchaInput" placeholder="Enter Captcha Answer">
+
+    <button id="submitBtn" class="submit-btn">Register</button>
+
+    <p id="message"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
